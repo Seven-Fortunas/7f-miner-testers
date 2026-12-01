@@ -80,8 +80,11 @@ Double-click the setup file.
 - [ ] If Windows shows a prompt, it names **Seven Fortunas Inc** as the
       publisher, not "Unknown publisher".
 - [ ] If a blue **"Windows protected your PC"** screen appears, take a
-      screenshot for us, then click **More info** → **Run anyway**. It can
-      appear while Windows is still getting to know a new app.
+      screenshot for us, then click **More info** and check that the
+      publisher is **Seven Fortunas Inc**. Only then click **Run anyway**:
+      the screen can appear while Windows is still getting to know a new
+      app. If the publisher is missing or different, don't run the file;
+      tell us instead.
 - [ ] The first page explains what 7F Miner does: it runs a testnet node,
       mines only after you press Start Mining, and uses the internet.
 - [ ] You have to accept the Terms of Use to continue.
