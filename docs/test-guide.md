@@ -213,6 +213,9 @@ Short notes are fine. Please include:
   `sf-miner-gui-log-<time>.txt` and shows where it saved it (in
   `%APPDATA%\7F Miner\testnet`). Attach that file to your email.
 
+If 7F Miner shows a message that something went wrong, it names a file with
+the details. Attach that file to your email.
+
 **Never send your 24 words, app password or API key**, to us or anyone.
 
 What changed in each version: see the notes of each release on the
